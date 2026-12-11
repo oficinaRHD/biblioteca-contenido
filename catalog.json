@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 11,
+  "catalogVersion": 12,
   "updatedAt": "2026-11-18T01:45:00Z",
   "bases": {
     "files": "https://github.com/oficinaRHD/biblioteca-contenido/releases/download/bf_content/",
