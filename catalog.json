@@ -394,6 +394,24 @@
       "file": { "path": "bk_023.pdf", "sizeBytes": 309719 },
       "addedAt": "2026-11-17",
       "featured": false
+    },
+    {
+      "id": "bk_0024",
+      "title": "Los millonarios no nacen, se hacen",
+      "subtitle": "Manual para conseguir tu libertad financiera",
+      "authors": ["Juan A. Guerrero"],
+      "categoryIds": ["economia"],
+      "tags": ["Autoayuda", "Referencia"],
+      "language": "es",
+      "level": "beginner",
+      "year": 2014,
+      "description": "¿Estás realmente preparado para atraer la riqueza? Si es así, debes saber que todas las personas que han llegado a convertirse en millonarios han estimulado su cerebro, modifica- do sus creencias y cambiado sus hábitos para crear una forma de pensamiento diferente, que les permitiese descubrir oportunidades para atraer riqueza donde otros antes no vieron nada.",
+      "license": "other",
+      "source": "Edición en español, 2014. Derechos reservados.",
+      "cover": { "path": "bk_024.webp", "sizeBytes": 201694 },
+      "file": { "path": "bk_024.pdf", "sizeBytes": 759657 },
+      "addedAt": "2026-12-11",
+      "featured": false
     }
   ]
 }
